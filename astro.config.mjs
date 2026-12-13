@@ -25,8 +25,8 @@ export default defineConfig({
   adapter: netlify(),
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Rubik",
+      provider: fontProviders.google(),
       cssVariable: "--font-rubik",
       weights: [300, 400, 500],
       styles: ["normal"],

@@ -5,6 +5,10 @@
 /* prettier-ignore */
 @source inline("bg-theme-soft-orange bg-theme-soft-blue bg-theme-light-red bg-theme-lime-green bg-theme-primary-violet bg-theme-light-yellow");
 
+@theme inline {
+  --font-sans: var(--font-rubik);
+}
+
 @theme {
   --color-theme-blue: hsl(246, 80%, 60%);
   --color-theme-soft-orange: hsl(15, 100%, 70%);
@@ -23,6 +27,4 @@
   --breakpoint-md: 50rem;
   --breakpoint-lg: 75rem;
   --breakpoint-xl: 80rem;
-
-  --font-rubik: "Rubik", "sans-serif";
 }
